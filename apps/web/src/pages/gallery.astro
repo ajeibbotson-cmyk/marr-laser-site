@@ -4,7 +4,7 @@ import SanityImage from '@components/SanityImage.astro';
 import CTABanner from '@components/CTABanner.astro';
 import { sanityClient } from '@lib/sanity';
 import { galleryPostsQuery } from '@lib/queries';
-import type { GalleryPost } from '@foxhue/shared';
+import type { GalleryPost } from '@marr/shared';
 
 const posts: GalleryPost[] = await sanityClient.fetch(galleryPostsQuery);
 

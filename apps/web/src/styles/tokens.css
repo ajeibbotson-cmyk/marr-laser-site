@@ -1,10 +1,5 @@
-/* Auto-generated from project.json — do not edit manually */
-/* Run "npm run scaffold" to regenerate */
-/*
- * NOTE: the scaffold script will need to be updated to emit the new
- * fontWeights, headingStyle, eyebrow, buttonLabel, and shadows blocks.
- * Until that lands, this file represents the hand-written target.
- */
+/* Design tokens for the MARR Laser & Skin Clinic website. */
+/* Edit this file directly to change colours, fonts, spacing or shadows. */
 
 :root {
   /* Colors */

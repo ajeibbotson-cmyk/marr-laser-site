@@ -3,7 +3,7 @@ import BaseLayout from '@layouts/BaseLayout.astro';
 import FAQAccordion from '@components/FAQAccordion.astro';
 import { sanityClient } from '@lib/sanity';
 import { faqsQuery } from '@lib/queries';
-import type { FAQ } from '@foxhue/shared';
+import type { FAQ } from '@marr/shared';
 
 const faqs: FAQ[] = await sanityClient.fetch(faqsQuery);
 ---

@@ -3,7 +3,7 @@ import BaseLayout from '@layouts/BaseLayout.astro';
 import BlogList from '@components/BlogList.astro';
 import { sanityClient } from '@lib/sanity';
 import { blogPostsQuery } from '@lib/queries';
-import type { BlogPost } from '@foxhue/shared';
+import type { BlogPost } from '@marr/shared';
 
 const posts: BlogPost[] = await sanityClient.fetch(blogPostsQuery);
 ---

@@ -5,7 +5,7 @@ import PortableText from '@components/PortableText.astro';
 import TeamTeaser from '@components/TeamTeaser.astro';
 import { sanityClient } from '@lib/sanity';
 import { pageBySlugQuery, teamMembersQuery } from '@lib/queries';
-import type { Page, TeamMember } from '@foxhue/shared';
+import type { Page, TeamMember } from '@marr/shared';
 
 const page: Page = await sanityClient.fetch(pageBySlugQuery, { slug: 'about' });
 const teamMembers: TeamMember[] = await sanityClient.fetch(teamMembersQuery);

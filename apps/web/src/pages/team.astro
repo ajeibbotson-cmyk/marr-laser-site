@@ -4,7 +4,7 @@ import TeamSection from '@components/TeamSection.astro';
 import CTABanner from '@components/CTABanner.astro';
 import { sanityClient } from '@lib/sanity';
 import { teamMembersQuery } from '@lib/queries';
-import type { TeamMember } from '@foxhue/shared';
+import type { TeamMember } from '@marr/shared';
 
 const teamMembers: TeamMember[] = await sanityClient.fetch(teamMembersQuery);
 ---

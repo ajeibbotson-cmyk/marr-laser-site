@@ -1,5 +1,5 @@
 {
-  "name": "foxhue-starter-template",
+  "name": "marr-laser-site",
   "private": true,
   "workspaces": [
     "apps/*",
@@ -11,7 +11,6 @@
     "dev:all": "npm run dev --workspace=apps/web & npm run dev --workspace=apps/studio",
     "build": "npm run build --workspace=apps/web",
     "build:studio": "npm run build --workspace=apps/studio",
-    "preview": "npm run preview --workspace=apps/web",
-    "scaffold": "node scripts/scaffold.mjs"
+    "preview": "npm run preview --workspace=apps/web"
   }
 }

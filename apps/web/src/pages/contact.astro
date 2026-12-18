@@ -3,7 +3,7 @@ import BaseLayout from '@layouts/BaseLayout.astro';
 import ContactForm from '@components/ContactForm.astro';
 import { sanityClient } from '@lib/sanity';
 import { siteSettingsQuery } from '@lib/queries';
-import type { SiteSettings } from '@foxhue/shared';
+import type { SiteSettings } from '@marr/shared';
 
 const settings: SiteSettings = await sanityClient.fetch(siteSettingsQuery);
 

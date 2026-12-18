@@ -1,4 +1,4 @@
-// Shared types for foxhue starter template
+// Shared types for the MARR Laser & Skin Clinic website
 // Used by both Astro frontend and Sanity Studio
 
 export type { SanityImage, SanitySlug, SanityReference, SanityBlock } from './sanity';

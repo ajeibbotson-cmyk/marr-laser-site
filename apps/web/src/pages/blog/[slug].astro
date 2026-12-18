@@ -4,7 +4,7 @@ import SanityImage from '@components/SanityImage.astro';
 import PortableText from '@components/PortableText.astro';
 import { sanityClient } from '@lib/sanity';
 import { blogPostsQuery, blogPostBySlugQuery } from '@lib/queries';
-import type { BlogPost } from '@foxhue/shared';
+import type { BlogPost } from '@marr/shared';
 
 export async function getStaticPaths() {
   const posts: BlogPost[] = await sanityClient.fetch(blogPostsQuery);

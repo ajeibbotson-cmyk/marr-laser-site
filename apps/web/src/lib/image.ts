@@ -1,5 +1,5 @@
 import imageUrlBuilder from '@sanity/image-url';
-import type { SanityImage } from '@foxhue/shared';
+import type { SanityImage } from '@marr/shared';
 import { sanityClient } from './sanity';
 
 const builder = imageUrlBuilder(sanityClient);

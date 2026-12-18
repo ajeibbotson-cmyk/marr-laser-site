@@ -123,4 +123,4 @@ Changes typically appear on the website within a few minutes of publishing.
 
 ## Need Help?
 
-Contact Foxhue: **hello@foxhue.com**
+Contact whoever looks after your website.

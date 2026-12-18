@@ -16,7 +16,7 @@ import {
   featuredServicesQuery,
   testimonialsQuery,
 } from '@lib/queries';
-import type { SiteSettings, Service, Testimonial } from '@foxhue/shared';
+import type { SiteSettings, Service, Testimonial } from '@marr/shared';
 
 const settings: SiteSettings = await sanityClient.fetch(siteSettingsQuery);
 const services: Service[] = await sanityClient.fetch(featuredServicesQuery);

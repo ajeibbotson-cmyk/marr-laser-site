@@ -72,15 +72,13 @@ Astro + Sanity CMS production website for MARR Laser & Skin Clinic, Paisley.
 - `npm run dev:studio` — Start Sanity Studio (:3333)
 - `npm run dev:all` — Start both
 - `npm run build` — Build Astro for production
-- `npm run scaffold` — Generate tokens.css from project.json
 
 ## Key Files
-- `project.json` — MARR brand config (colors, fonts, features)
 - `MARR_DESIGN_SYSTEM.md` — Full design system reference (tokens, components, brand rules)
-- `.env` — Sanity project ID and dataset (copy from `.env.example`)
+- `.env` — Optional settings: GTM, Cookiebot, contact form overrides (copy from `.env.example`)
 - `apps/web/src/lib/sanity.ts` — Sanity client
 - `apps/web/src/lib/queries.ts` — GROQ queries
-- `apps/web/src/styles/tokens.css` — Design tokens (generated from project.json)
+- `apps/web/src/styles/tokens.css` — Design tokens (colours, fonts, spacing, shadows)
 
 ## Conventions
 - All pages fetch data from Sanity at build time (SSG)

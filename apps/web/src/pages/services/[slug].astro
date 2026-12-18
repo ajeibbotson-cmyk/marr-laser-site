@@ -7,7 +7,7 @@ import CTABanner from '@components/CTABanner.astro';
 import { sanityClient } from '@lib/sanity';
 import { servicesQuery, serviceBySlugQuery } from '@lib/queries';
 import { sanityImageUrl } from '@lib/image';
-import type { Service, SanityBlock, TreatmentSection as TreatmentSectionType } from '@foxhue/shared';
+import type { Service, SanityBlock, TreatmentSection as TreatmentSectionType } from '@marr/shared';
 
 export async function getStaticPaths() {
   const services: Service[] = await sanityClient.fetch(servicesQuery);

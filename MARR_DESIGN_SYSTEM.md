@@ -2,7 +2,7 @@
 
 Pixel-close recreation of the MARR marketing site in JSX.
 
-**Source**: `foxhue/marr-laser/website/` (styles.css, index.html).
+**Source**: the original MARR website design (styles.css, index.html).
 
 ## Components
 - `Nav.jsx` — sticky centered-logo nav with taupe pill hover

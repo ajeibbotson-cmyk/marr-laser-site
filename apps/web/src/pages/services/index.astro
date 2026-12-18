@@ -3,7 +3,7 @@ import BaseLayout from '@layouts/BaseLayout.astro';
 import ServicesGrid from '@components/ServicesGrid.astro';
 import { sanityClient } from '@lib/sanity';
 import { servicesQuery } from '@lib/queries';
-import type { Service } from '@foxhue/shared';
+import type { Service } from '@marr/shared';
 
 const services: Service[] = await sanityClient.fetch(servicesQuery);
 ---
